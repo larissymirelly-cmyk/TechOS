@@ -1,36 +1,29 @@
+:::writing{variant="document" id="62841"}
+# Estimativas de Esforço — TechOS
 
-# Estimativas do Backlog
+## Planning Poker — Sequência de Fibonacci
 
-As estimativas das histórias de usuário foram realizadas utilizando a sequência de Fibonacci, conforme o guia.
+As estimativas das histórias de usuário foram definidas utilizando a sequência de Fibonacci: 1, 2, 3, 5, 8 e 13 Story Points.
 
-## Tabela de Estimativas
-
-| História | Descrição | Story Points |
+| ID | História de Usuário | Story Points |
 |---|---|---:|
-| US01 | Login de usuários | 8 |
-| US02 | Cadastro de clientes | 3 |
-| US03 | Cadastro de equipamentos | 3 |
-| US04 | Abertura de ordem de serviço | 5 |
-| US05 | Atualização do status da ordem de serviço | 3 |
-| US06 | Geração de relatórios | 5 |
+| US01 | Login | 8 |
+| US02 | Cadastro de Clientes | 3 |
+| US03 | Cadastro de Equipamentos | 3 |
+| US04 | Abertura de Ordem de Serviço | 5 |
+| US05 | Atualização de Status da OS | 3 |
+| US06 | Relatórios | 5 |
 
 ## Justificativas
 
-- **US01 – 8 pontos:** envolve autenticação de usuários, segurança e geração de token JWT.
-- **US02 – 3 pontos:** cadastro, edição, consulta e exclusão de clientes.
-- **US03 – 3 pontos:** cadastro e gerenciamento de equipamentos vinculados aos clientes.
-- **US04 – 5 pontos:** abertura de ordens de serviço com preenchimento de dados e validações.
-- **US05 – 3 pontos:** atualização e acompanhamento do status das ordens de serviço.
-- **US06 – 5 pontos:** geração de relatórios com organização e consulta de informações.
+- **US01 — Login (8 pontos):** envolve autenticação, validação de credenciais e segurança.
+- **US02 — Clientes (3 pontos):** envolve cadastro, consulta, edição e exclusão.
+- **US03 — Equipamentos (3 pontos):** possui operações CRUD semelhantes às de clientes.
+- **US04 — Abertura de OS (5 pontos):** exige relacionamento entre clientes, equipamentos e ordens de serviço.
+- **US05 — Atualização de Status (3 pontos):** envolve alteração e validação do estado da ordem de serviço.
+- **US06 — Relatórios (5 pontos):** exige organização, consulta e apresentação dos dados.
 
-## Total de Story Points
+## Total de esforço
 
-27 pontos.
-
-## Cronograma das Sprints
-
-| Sprint | Histórias de Usuário | Objetivo |
-|---|---|---|
-| Sprint 1 | US01 e US02 | Implementar login e cadastro de clientes |
-| Sprint 2 | US03 e US04 | Implementar cadastro de equipamentos e abertura de OS |
-| Sprint 3 | US05 e US06 | Implementar atualização de status e relatórios |
+**27 Story Points.**
+:::
