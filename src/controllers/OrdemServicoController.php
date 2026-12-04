@@ -10,7 +10,7 @@ class OrdemServicoController
         if (
             empty($clienteId) ||
             empty($equipamentoId) ||
-            empty($descricao)
+            empty(trim($descricao))
         ) {
             return [
                 "sucesso" => false,
@@ -18,7 +18,7 @@ class OrdemServicoController
             ];
         }
 
-        $ordem = new OrdemServico(
+        $ordemServico = new OrdemServico(
             $clienteId,
             $equipamentoId,
             $descricao
@@ -27,7 +27,31 @@ class OrdemServicoController
         return [
             "sucesso" => true,
             "mensagem" => "Ordem de serviço criada com sucesso.",
-            "ordem" => $ordem
+            "ordemServico" => $ordemServico
+        ];
+    }
+
+    public function atualizarStatus($ordemServico, $novoStatus)
+    {
+        $statusPermitidos = [
+            "Aberta",
+            "Em andamento",
+            "Concluída",
+            "Cancelada"
+        ];
+
+        if (!in_array($novoStatus, $statusPermitidos, true)) {
+            return [
+                "sucesso" => false,
+                "mensagem" => "Status inválido."
+            ];
+        }
+
+        $ordemServico->setStatus($novoStatus);
+
+        return [
+            "sucesso" => true,
+            "mensagem" => "Status atualizado com sucesso."
         ];
     }
 }
