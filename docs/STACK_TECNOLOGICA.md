@@ -3,7 +3,7 @@
 
 ## 1. Apresentação
 
-O TechOS é um sistema de gerenciamento de ordens de serviço desenvolvido para a empresa fictícia TechServices. Seu objetivo é facilitar o controle de clientes, equipamentos e ordens de serviço.
+O TechOS é um sistema de gerenciamento de ordens de serviço desenvolvido para a empresa fictícia TechServices.
 
 ## 2. Tecnologias Escolhidas
 
@@ -13,31 +13,34 @@ O TechOS é um sistema de gerenciamento de ordens de serviço desenvolvido para 
 - JavaScript: interatividade e validações.
 
 ### Backend
-- Node.js: desenvolvimento do servidor e da API.
-- PHP: suporte à lógica de backend e integração com o banco de dados.
+- PHP: linguagem principal utilizada na lógica do sistema.
+- Node.js: tecnologia prevista na stack oficial do projeto para desenvolvimento de APIs.
+- PDO: comunicação entre PHP e MySQL.
 
 ### Banco de Dados
-- MySQL: armazenamento e gerenciamento dos dados.
-- MySQL Workbench: modelagem e administração do banco de dados.
+- MySQL: armazenamento dos dados.
+- MySQL Workbench: modelagem e administração do banco.
 
 ### Ferramentas de Desenvolvimento
-- Visual Studio Code: edição do código.
-- Git: controle de versão.
-- GitHub: hospedagem do repositório e colaboração.
-- XAMPP: ambiente de desenvolvimento local.
+- Visual Studio Code.
+- Git.
+- GitHub.
+- XAMPP.
 
 ## 3. Justificativa das Escolhas
 
-As tecnologias foram escolhidas por serem amplamente utilizadas no desenvolvimento de sistemas web, oferecerem recursos adequados ao projeto e permitirem a integração entre frontend, backend e banco de dados.
+As tecnologias foram escolhidas por oferecerem recursos adequados ao desenvolvimento de sistemas web, facilitando a integração entre interface, processamento e banco de dados.
+
+O PHP foi priorizado na implementação do backend por sua integração com MySQL e pelo ambiente XAMPP.
 
 ## 4. Arquitetura
 
-O TechOS utilizará uma arquitetura dividida em três camadas:
+O TechOS utilizará três camadas:
 
-- Frontend: interface utilizada pelos usuários.
-- Backend: processamento das regras de negócio e comunicação com o banco.
-- Banco de Dados: armazenamento das informações do sistema.
+- Frontend: interface dos usuários.
+- Backend: processamento das regras de negócio.
+- Banco de Dados: armazenamento das informações.
 
 ## 5. Conclusão
 
-A stack tecnológica escolhida oferece os recursos necessários para desenvolver o TechOS de forma organizada, segura, funcional e de fácil manutenção.
+A stack tecnológica oferece os recursos necessários para desenvolver o TechOS de maneira organizada, segura, funcional e de fácil manutenção.
